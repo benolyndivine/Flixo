@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Flixo</string>
+    <string name="title_activity_main">Flixo</string>
+    <string name="package_name">com.company.appname</string>
+    <string name="custom_url_scheme">com.company.appname</string>
+    
+    <!-- ADD THIS LINE BELOW -->
+    <string name="default_web_client_id">745738091444-494lp6opaua2ni4h9uvtcr6ir45gf9am.apps.googleusercontent.com</string>
+</resources>

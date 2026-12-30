@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "745738091444",
+    "project_id": "flixo-7c1e3",
+    "storage_bucket": "flixo-7c1e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745738091444:android:001f22def4bc82e18810e1",
+        "android_client_info": {
+          "package_name": "com.flixo.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745738091444-ot5bd7pammhjf190rfuf2r85tl346usv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flixo.app",
+            "certificate_hash": "813924b10d0d801dc81042366bf0b4ab54241228"
+          }
+        },
+        {
+          "client_id": "745738091444-494lp6opaua2ni4h9uvtcr6ir45gf9am.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXMWBOLEE5a5RBHtyczJ-eRhNsaTtONjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745738091444-494lp6opaua2ni4h9uvtcr6ir45gf9am.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
