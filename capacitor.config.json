@@ -8,10 +8,9 @@
     "allowNavigation": ["*"]
   },
   "plugins": {
-    "GoogleAuth": {
-      "scopes": ["profile", "email"],
-      "serverClientId": "745738091444-494lp6opaua2ni4h9uvtcr6ir45gf9am.apps.googleusercontent.com",
-      "forceCodeForRefreshToken": true
+    "FirebaseAuthentication": {
+      "skipNativeAuth": true,
+      "providers": ["google.com"]
     }
   }
 }

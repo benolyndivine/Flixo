@@ -18,7 +18,6 @@ dependencies {
     implementation project(':capacitor-screen-orientation')
     implementation project(':capacitor-status-bar')
     implementation project(':capgo-capacitor-mute')
-    implementation project(':codetrix-studio-capacitor-google-auth')
     implementation project(':capacitor-native-biometric')
 
 }

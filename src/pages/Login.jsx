@@ -1,11 +1,11 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate, Link } from 'react-router-dom';
 import { Lock, Mail, ArrowRight, Eye, EyeOff } from 'lucide-react';
 import { signInWithPopup, signInWithCredential, GoogleAuthProvider } from 'firebase/auth';
 import { auth, provider } from '../firebase/firebase';
 import { Capacitor } from '@capacitor/core';
-import { GoogleAuth } from '@codetrix-studio/capacitor-google-auth';
+import { FirebaseAuthentication } from '@capacitor-firebase/authentication';
 import logo from '../assets/logos/logo.png';
 
 const Login = () => {
@@ -17,18 +17,6 @@ const Login = () => {
 
   const { login } = useAuth();
   const navigate = useNavigate();
-
-  const WEB_CLIENT_ID = '745738091444-494lp6opaua2ni4h9uvtcr6ir45gf9am.apps.googleusercontent.com';
-
-  useEffect(() => {
-    if (Capacitor.isNativePlatform()) {
-      GoogleAuth.initialize({
-        clientId: WEB_CLIENT_ID,
-        scopes: ['profile', 'email'],
-        grantOfflineAccess: true,
-      });
-    }
-  }, []);
 
   const handleLogin = async (e) => {
     e.preventDefault();
@@ -51,11 +39,11 @@ const Login = () => {
 
     try {
       if (Capacitor.isNativePlatform()) {
-        const googleUser = await GoogleAuth.signIn();
-        const idToken = googleUser?.authentication?.idToken;
+        const result = await FirebaseAuthentication.signInWithGoogle();
+        const idToken = result?.credential?.idToken;
 
         if (!idToken) {
-          throw new Error('No idToken returned from GoogleAuth.signIn()');
+          throw new Error('No idToken returned from FirebaseAuthentication.signInWithGoogle()');
         }
 
         const credential = GoogleAuthProvider.credential(idToken);
